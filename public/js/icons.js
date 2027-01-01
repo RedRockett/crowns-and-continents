@@ -1,0 +1,17 @@
+// Small line pictures for resources, technologies and orders
+const s = (d, c = 'currentColor', x = '') => `<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${x}<path d="${d}"/></svg>`;
+export const RI = {
+  f: '<svg viewBox="0 0 24 24"><path d="M5 12c0-5 4-7 8-6 5 1 7 5 5 9-2 4-7 5-10 3-2-1-3-3-3-6z" fill="#d8503a"/><path d="M8 11c1-3 4-4 6-3" stroke="#ffb3a0" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M16 17l4 4" stroke="#f5ecda" stroke-width="3" stroke-linecap="round"/></svg>',
+  w: '<svg viewBox="0 0 24 24"><rect x="2" y="12" width="17" height="6" rx="3" fill="#8a5a32"/><rect x="5" y="6" width="17" height="6" rx="3" fill="#a87242"/><circle cx="19" cy="9" r="2.6" fill="#e6c08a"/><circle cx="16" cy="15" r="2.6" fill="#e6c08a"/></svg>',
+  g: '<svg viewBox="0 0 24 24"><ellipse cx="10" cy="16" rx="7" ry="4" fill="#b98316"/><ellipse cx="10" cy="14" rx="7" ry="4" fill="#f4c430"/><ellipse cx="14" cy="9.500" rx="7" ry="4" fill="#b98316"/><ellipse cx="14" cy="7.500" rx="7" ry="4" fill="#ffdb5c"/></svg>',
+  s: '<svg viewBox="0 0 24 24"><path d="M3 18l3-8 6-4 7 3 2 8-4 3H6z" fill="#9aa4ad"/><path d="M6 10l6-4 7 3-6 4z" fill="#d3dae0"/><path d="M13 13l-1 7" stroke="#6f7a84" stroke-width="1.500"/></svg>',
+  p: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.500" fill="#f5ecda"/><path d="M3 21c0-6 4-8 9-8s9 2 9 8z" fill="#a9c9e6"/></svg>',
+};
+const W = '#f5ecda', Y = '#f0b73a';
+export const TI = {
+  loom: s('M5 4v16M19 4v16M5 7h14M5 11h14M5 15h14M9 7v8M15 7v8', W), cart: s('M3 6h3l3 9h9l2-7H8M10 19a1.500 1.500 0 1 0 .1 0M17 19a1.500 1.500 0 1 0 .1 0', W), wood1: s('M5 20L16 7M12 4c4-1 7 1 8 5-3 1-6 0-8-5z', W), wood2: s('M3 8h18v4l-2 3-2-3-2 3-2-3-2 3-2-3-2 3-2-3-2 3z', W), wood3: s('M12 4a8 8 0 1 0 .1 0M12 4v16M4 12h16', W), farm1: s('M12 21V9M12 9c-4 0-5-3-5-6 4 0 5 3 5 6zM12 9c4 0 5-3 5-6-4 0-5 3-5 6zM12 16c-3 0-5-2-5-4M12 16c3 0 5-2 5-4', Y), gold1: s('M4 20L15 9M9 4c5 0 9 3 11 9M12 12l-8 8', Y), stone1: s('M4 20L15 9M9 4c5 0 9 3 11 9', W),
+  atk1: s('M5 19L19 5M19 5h-5M19 5v5M5 14l5 5M4 20l3-3', W), bow1: s('M6 3c10 2 13 8 15 15M6 3l15 15M3 21L15 9M15 9h-4M15 9v4', W), mail1: s('M12 3l7 3v6c0 5-3 7-7 9-4-2-7-4-7-9V6zM12 3v18M5 11h14', W), pad1: s('M8 4l4 2 4-2 4 4-3 3v9H7v-9L4 8z', W), squire: s('M7 3v11l-3 3v3h7l2-3h7v-2l-6-3V3z', W), blood: s('M5 21c0-7 2-9 4-11L8 4l5 3c5 1 6 5 7 9l-3 1-4-3c-1 3 0 5 1 7z', W), husb: s('M6 4c-3 6-2 14 3 16l1-3c-3-3-3-8-1-12zM18 4c3 6 2 14-3 16l-1-3c3-3 3-8 1-12z', W), elite: s('M4 18h16M4 18L3 7l5 4 4-7 4 7 5-4-1 11', Y), mason: s('M3 5h18v14H3zM3 10h18M3 15h18M9 5v5M15 10v5M9 15v4', W), faith: s('M12 3v18M7 8h10M9 4.500h6M9 17l6-2', Y),
+  age: s('M4 18h16M4 18L3 7l5 4 4-7 4 7 5-4-1 11', Y),
+  amove: s('M4 20L20 4M20 4h-6M20 4v6M4 4l6 6M14 14l6 6', '#ff8f7a'), stop: s('M7 7h10v10H7z', W), stance: s('M12 3l7 3v6c0 5-3 7-7 9-4-2-7-4-7-9V6z', W), gar: s('M4 21V9l8-6 8 6v12M12 9v9M8 14l4 4 4-4', W), ungar: s('M4 21V9l8-6 8 6v12M12 18V10M8 13l4-4 4 4', W), bell: s('M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4', Y), explore: s('M12 3a9 9 0 1 0 .1 0M15 9l-2 5-5 2 2-5z', W), mil: s('M4 20L20 4M20 20L4 4M3 16l5 5M21 16l-5 5', W), eco: s('M4 21V11l8-7 8 7v10zM10 21v-6h4v6', W), del: s('M5 7h14M9 7V4h6v3M7 7l1 14h8l1-14', '#ff8f7a'), rally: s('M6 21V4l12 4-12 4', W),
+};
+TI.cart2 = TI.cart; TI.farm2 = TI.farm3 = TI.farm1; TI.gold2 = TI.gold1; TI.atk2 = TI.atk3 = TI.atk1; TI.bow2 = TI.bow3 = TI.bow1; TI.mail2 = TI.mail3 = TI.mail1; TI.pad2 = TI.pad1; TI.age2 = TI.age3 = TI.age4 = TI.age;

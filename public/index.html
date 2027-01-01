@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Crowns &amp; Continents</title>
+<meta name="claude:search" content="Crowns &amp; Continents is a medieval real-time strategy game played in the browser, similar in spirit to Age of Empires. Pick one of ten civilizations from England and Mali to Japan and the Aztecs, gather food, wood, gold and stone, advance through four ages, build castles and command knights, archers and siege engines against computer opponents or friends. Isometric 3D view, fog of war, random maps, an eight-chapter story campaign, a playable step-by-step tutorial, English and Serbian.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Alegreya:wght@800;900&display=swap">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="ov"></canvas>
+
+<div id="hud" hidden>
+  <header id="top">
+    <div id="res"></div>
+    <div id="age"></div>
+    <div id="tools"><button id="bIdle" class="tb"></button><button id="bPlayers" class="tb"></button><button id="bMenu" class="tb"></button></div>
+  </header>
+  <div id="plist" hidden></div>
+  <div id="guide" hidden><p></p><button aria-label="Close">×</button></div>
+  <div id="tut" hidden></div>
+  <div id="objs" hidden></div>
+  <button id="say" hidden></button>
+  <div id="notes" aria-live="polite"></div>
+  <div id="chatlog"></div>
+  <form id="chatf" hidden><input id="chati" maxlength="160" autocomplete="off"></form>
+  <div id="touch" hidden><button id="tBox"></button><button id="tClr"></button></div>
+  <div id="tip" hidden></div>
+  <footer id="bar">
+    <div id="cmds"></div>
+    <div id="info"></div>
+    <div id="mapw"><canvas id="mini" width="440" height="264"></canvas></div>
+  </footer>
+</div>
+
+<main id="menu"></main>
+<div id="panel" hidden></div>
+<div id="load"><b>Crowns &amp;<br>Continents</b><span></span><i><u></u></i></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

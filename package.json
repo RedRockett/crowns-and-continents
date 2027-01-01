@@ -1,0 +1,19 @@
+{
+  "name": "crowns-and-continents",
+  "version": "1.0.0",
+  "description": "Medieval real-time strategy for the browser with online rooms",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/match.mjs && node test/campaign.mjs && node test/online.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
